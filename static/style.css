@@ -1,0 +1,122 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    background-image: linear-gradient(180deg, rgba(20, 32, 56, 0.88), rgba(28, 45, 75, 0.82)),
+                      url('https://images.unsplash.com/photo-1486401899868-0e435ed851d1?auto=format&fit=crop&w=1800&q=80');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #f0f2f8;
+}
+
+h1 {
+    text-align: center;
+    color: #f7fbff;
+    margin-top: 0;
+}
+
+form {
+    text-align: center;
+    margin: 20px auto;
+    max-width: 860px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 24px;
+    border-radius: 18px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.18);
+}
+
+input {
+    padding: 12px 14px;
+    margin: 8px 6px;
+    border: 1px solid #d7dbe1;
+    border-radius: 12px;
+    width: calc(50% - 24px);
+    max-width: 260px;
+    font-size: 0.95rem;
+    outline: none;
+    color: #1f2a3a;
+    background: #ffffff;
+}
+
+button {
+    padding: 12px 22px;
+    background-color: #2068ff;
+    color: white;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #0f4dd8;
+    transform: translateY(-1px);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 28px 70px rgba(8, 18, 42, 0.18);
+}
+
+th, td {
+    border: none;
+    padding: 16px 14px;
+    text-align: center;
+    color: #2d3b57;
+}
+
+th {
+    background-color: rgba(32, 104, 255, 0.92);
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 0.95rem;
+}
+
+table, th, td {
+    color: #243047;
+}
+
+form, #chat-container {
+    color: #243047;
+}
+
+tr:nth-child(even) {
+    background: rgba(246, 249, 255, 0.85);
+}
+
+a {
+    color: #1c54d9;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+#chat-messages {
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 14px;
+    padding: 14px;
+    min-height: 120px;
+}
+
+#chat-messages p {
+    color: #17233d;
+    margin: 8px 0;
+}
+
+#chat-container {
+    max-width: 860px;
+    margin: 0 auto 24px;
+}
+
+input, button {
+    box-shadow: 0 10px 30px rgba(15, 23, 55, 0.08);
+}
